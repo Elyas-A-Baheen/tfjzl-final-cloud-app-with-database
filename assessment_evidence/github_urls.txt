@@ -3,3 +3,15 @@ https://github.com/Elyas-A-Baheen/tfjzl-final-cloud-app-with-database/blob/main/
 
 Task 2 - admin.py
 https://github.com/Elyas-A-Baheen/tfjzl-final-cloud-app-with-database/blob/main/onlinecourse/admin.py
+
+Task 3 - course_detail_bootstrap.html
+https://github.com/Elyas-A-Baheen/tfjzl-final-cloud-app-with-database/blob/main/onlinecourse/templates/onlinecourse/course_detail_bootstrap.html
+
+Task 5 - views.py
+https://github.com/Elyas-A-Baheen/tfjzl-final-cloud-app-with-database/blob/main/onlinecourse/views.py
+
+Task 5 - urls.py
+https://github.com/Elyas-A-Baheen/tfjzl-final-cloud-app-with-database/blob/main/onlinecourse/urls.py
+
+Task 6 - exam_result_bootstrap.html
+https://github.com/Elyas-A-Baheen/tfjzl-final-cloud-app-with-database/blob/main/onlinecourse/templates/onlinecourse/exam_result_bootstrap.html
