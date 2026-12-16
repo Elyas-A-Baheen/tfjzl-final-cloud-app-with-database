@@ -1,0 +1,5 @@
+Task 1 - models.py
+https://github.com/Elyas-A-Baheen/tfjzl-final-cloud-app-with-database/blob/main/onlinecourse/models.py
+
+Task 2 - admin.py
+https://github.com/Elyas-A-Baheen/tfjzl-final-cloud-app-with-database/blob/main/onlinecourse/admin.py
